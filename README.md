@@ -24,6 +24,23 @@ The Online Shoppers Purchasing Intention dataset from the UCI Machine Learning R
 -  Used medians instead of averages for browsing behavior, because a few very long visits pull the averages up.
 -  Built five pages: conversion and timing, visitor type, browsing behavior, traffic and special days, and a summary.
 
+   ## The report
+
+### Page 1: Conversion and timing
+![Page 1: Conversion and timing](Screenshots/page-1-conversion-&-timing.png)
+
+### Page 2: Visitor type
+![Page 2: Visitor type](Screenshots/page-2-visitor-type.png)
+
+### Page 3: Browsing behaviour
+![Page 3: Browsing behaviour](Screenshots/page-3-browsing-behaviour.png)
+
+### Page 4: Traffic and special days
+![Page 4: Traffic and special days](Screenshots/page-4-traffic-&-special-days.png)
+
+### Page 5: Summary
+![Page 5: Summary](Screenshots/page-5-summary.png)
+
 ## What I found
 
 -  About 15.63% of visits end in a purchase. Conversion climbs through the year and peaks in November (25.5%). Weekends are slightly better than weekdays (17.5% vs 15.1%).
